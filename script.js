@@ -1,6 +1,8 @@
 (() => {
   // ===== CONFIG =====
   const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/ZZRMLN4WRJ';
+  const YM_COUNTER_ID = 0; // TODO: заменить на реальный номер счётчика Яндекс.Метрики
+  const ymGoal = (name) => { if (typeof ym === 'function') ym(YM_COUNTER_ID, 'reachGoal', name); };
 
   // ===== UTILS =====
   const yearEl = document.getElementById('year');
@@ -53,7 +55,7 @@
 
     if (payload._gotcha) return;
 
-    if (!payload.name || (!payload.phone && !payload.contact)) {
+    if (!payload.name || !payload.phone) {
       alert('Заполните имя и контактные данные');
       return;
     }
@@ -69,6 +71,7 @@
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       btn.textContent = 'Заявка отправлена ✓';
+      ymGoal('lead_submit');
       form.reset();
     } catch (err) {
       console.error(err);
@@ -76,6 +79,11 @@
     } finally {
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3000);
     }
+  });
+
+  // Metrika goal: click on any CTA button
+  document.querySelectorAll('.btn-primary, .btn-gold, .btn-ghost').forEach(btn => {
+    btn.addEventListener('click', () => ymGoal('cta_click'));
   });
 
   // Smooth scroll
@@ -93,7 +101,7 @@
 
   // Reveal on scroll
   const targets = document.querySelectorAll(
-    '.adv, .srv, .step, .fit, .faq__item, .form, .hero__card'
+    '.adv, .srv, .step, .fit, .faq__item, .form, .hero__card, .case, .founder__photo'
   );
   targets.forEach(el => el.classList.add('reveal'));
   const io = new IntersectionObserver(entries => {
