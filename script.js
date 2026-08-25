@@ -1,7 +1,7 @@
 (() => {
   // ===== CONFIG =====
   const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/ZZRMLN4WRJ';
-  const YM_COUNTER_ID = 0; // TODO: заменить на реальный номер счётчика Яндекс.Метрики
+  const YM_COUNTER_ID = 111900768;
   const ymGoal = (name) => { if (typeof ym === 'function') ym(YM_COUNTER_ID, 'reachGoal', name); };
 
   // ===== UTILS =====
@@ -84,6 +84,11 @@
   // Metrika goal: click on any CTA button
   document.querySelectorAll('.btn-primary, .btn-gold, .btn-ghost').forEach(btn => {
     btn.addEventListener('click', () => ymGoal('cta_click'));
+  });
+
+  // Metrika goal: click on any Telegram link
+  document.querySelectorAll('a[href*="t.me/"]').forEach(a => {
+    a.addEventListener('click', () => ymGoal('telegram_click'));
   });
 
   // Smooth scroll
