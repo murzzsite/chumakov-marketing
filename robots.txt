@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /chumakov-marketing/blog/preview/
+
+Sitemap: https://murzzsite.github.io/chumakov-marketing/sitemap.xml

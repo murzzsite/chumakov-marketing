@@ -1,0 +1,38 @@
+{
+  "siteName": "Chumakov Marketing",
+  "siteUrl": "https://murzzsite.github.io/chumakov-marketing",
+  "lang": "ru",
+  "repo": "murzzsite/chumakov-marketing",
+  "ref": "ZZRMLN4WRJ",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог о Яндекс Директ",
+  "blogDescription": "Практические материалы про настройку, ведение и аналитику Яндекс Директ для бизнеса.",
+  "homeTitle": "Статьи о рекламе",
+  "author": {
+    "name": "Александр Чумаков",
+    "jobTitle": "Chumakov Marketing",
+    "type": "Person"
+  },
+  "ctaTitle": "Обсудить ваш проект",
+  "ctaText": "Настройка и ведение Яндекс Директ от 55 000 ₽ в месяц. Рекламный бюджет отдельно.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#leadForm",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/"
+  ],
+  "indexNowKey": "7635f563614792bd194502946162b779",
+  "previewSecret": "5ad5fcbe3f8e7ce7",
+  "theme": {
+    "accent": "var(--purple)",
+    "surface": "var(--bg)",
+    "ink": "var(--text)",
+    "accent-soft": "var(--purple-light)",
+    "bg": "var(--bg)",
+    "text": "var(--text)",
+    "soft": "var(--text-soft)",
+    "line": "var(--border)"
+  }
+}
