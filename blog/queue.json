@@ -1,6 +1,6 @@
 {
   "site": "https://murzzsite.github.io/chumakov-marketing",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "awaiting": [
     {
       "slug": "audit-yandex-direct",
@@ -9,16 +9,15 @@
       "description": "Чек-лист для бизнеса: расходы, цели, поисковые запросы, посадочная страница и качество заявок перед аудитом Яндекс Директ.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://murzzsite.github.io/chumakov-marketing/blog/preview/b7a45f812a8c/audit-yandex-direct/"
-    },
-    {
-      "slug": "zayavki-iz-direkta-proverka",
-      "path": "articles/zayavki-iz-direkta-proverka.md",
-      "title": "Из Директа есть переходы, но мало обращений",
-      "description": "Как проверить связь запроса, объявления, посадочной страницы, формы и CRM до изменения рекламного бюджета.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/chumakov-marketing/blog/preview/82dc6bb176e0/zayavki-iz-direkta-proverka/"
     }
   ],
   "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "zayavki-iz-direkta-proverka",
+      "title": "Из Директа есть переходы, но мало обращений",
+      "url": "https://murzzsite.github.io/chumakov-marketing/blog/zayavki-iz-direkta-proverka/",
+      "date": "2026-12-28"
+    }
+  ]
 }
